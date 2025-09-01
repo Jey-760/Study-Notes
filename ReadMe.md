@@ -1,3 +1,3 @@
 # demo
 
-this is sample.
+This is a sample!
